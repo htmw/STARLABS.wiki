@@ -29,12 +29,12 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
 
 ## Team Members
 
-| Member | Pace Email | Role |
+| Member | Email | Role |
 |---|---|---|
-| **[Member 1]** | xx12345p@pace.edu | **Scrum Master / PM** |
-| **[Member 2]** | xx12345p@pace.edu | **Frontend Developer** |
-| **[Member 3]** | xx12345p@pace.edu | **Backend Developer** |
-| **[Member 4]** | xx12345p@pace.edu | **ML / Data Developer** |
+| **[Daniel Fox]** | df99571n@pace.edu/(dfox131@gmail.com) | **Scrum Master / PM** |
+| **[Manohar Killamsetti]** | mk91217n@pace.edu/(manoharkillamsetti@gmail.com) | **Frontend Developer** |
+| **[Swatej Mella]** | sm18331n@pace.edu/(swatejgoudm@gmail.com) | **Backend Developer** |
+| **[Siming Li]** | sl05809n@pace.edu/(lisiming3278@gmail) | **ML / Data Developer** |
 | **[Member 5]** | xx12345p@pace.edu | **DevOps / Cloud** |
 | **[Member 6]** | xx12345p@pace.edu | **QA / Documentation** |
 
