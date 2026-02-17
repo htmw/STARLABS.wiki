@@ -29,14 +29,36 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
 
 ## Team Members
 
-| Member | Email | Role |
-|---|---|---|
-| **[Daniel Fox]** | df99571n@pace.edu/(dfox131@gmail.com) | **Scrum Master / PM** |
-| **[Manohar Killamsetti]** | mk91217n@pace.edu/(manoharkillamsetti@gmail.com) | **Frontend Developer** |
-| **[Swatej Mella]** | sm18331n@pace.edu/(swatejgoudm@gmail.com) | **Backend Developer** |
-| **[Siming Li]** | sl05809n@pace.edu/(lisiming3278@gmail) | **ML / Data Developer** |
-| **[Member 5]** | xx12345p@pace.edu | **DevOps / Cloud** |
-| **[Member 6]** | xx12345p@pace.edu | **QA / Documentation** |
+<table style="width:100%; border-collapse: collapse;">
+  <tr>
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/user-attachments/assets/f5b85c67-1e53-4404-b2f2-61959e2eced9" width="200" height="250" style="object-fit: cover;">
+      <br />Daniel Fox<br>(<a href="mailto:df99571n@pace.edu">df99571n@pace.edu</a>)(<a href="mailto:dfox131@gmail.com">dfox131@gmail.com</a>)<br />Scrum Master / PM<br>
+    </td> 
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/identicons/manohar.png" width="200" height="250" style="object-fit: cover;">
+      <br />Manohar Killamsetti<br>(<a href="mailto:mk91217n@pace.edu">mk91217n@pace.edu</a>)(<a href="mailto:manoharkillamsetti@gmail.com">manoharkillamsetti@gmail.com</a>)<br />Frontend Developer<br>
+    </td>
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/identicons/swatej.png" width="200" height="250" style="object-fit: cover;">
+      <br />Swatej Mella<br>(<a href="mailto:sm18331n@pace.edu">sm18331n@pace.edu</a>)(<a href="mailto:swatejgoudm@gmail.com">swatejgoudm@gmail.com</a>)<br />Backend Developer<br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/identicons/siming.png" width="200" height="250" style="object-fit: cover;">
+      <br />Siming Li<br>(<a href="mailto:sl05809n@pace.edu">sl05809n@pace.edu</a>)(<a href="mailto:lisiming3278@gmail.com">lisiming3278@gmail.com</a>)<br />ML / Data Developer<br>
+    </td>
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/identicons/mem5.png" width="200" height="250" style="object-fit: cover;">
+      <br />Sarvesh Shah<br />(<a href="mailto:Ss41829n@pace.edu">Ss41829n@pace.edu</a>)(<a href="mailto:Sarveshshah2000@gmail.com">Sarveshshah2000@gmail.com</a>)<br />DevOps / Cloud<br>
+    </td>
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/identicons/mem6.png" width="200" height="250" style="object-fit: cover;">
+      <br />Member 6 Name<br>(<a href="mailto:xx12345p@pace.edu">xx12345p@pace.edu</a>)(<a href="mailto:personal@email.com">personal@email.com</a>)<br />QA / Documentation<br>
+    </td> 
+  </tr>
+</table>
 
 * * *
 
