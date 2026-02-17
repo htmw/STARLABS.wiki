@@ -46,7 +46,7 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
   </tr>
   <tr>
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://github.com/identicons/siming.png" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/user-attachments/assets/fe2c652e-e45f-4b5f-a999-9b93076e6805" width="200" height="250" style="object-fit: cover;">
       <br />Siming Li<br>(<a href="mailto:sl05809n@pace.edu">sl05809n@pace.edu</a>)(<a href="mailto:lisiming3278@gmail.com">lisiming3278@gmail.com</a>)<br />ML / Data Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
