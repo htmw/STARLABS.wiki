@@ -160,44 +160,170 @@ KneeVision follows a simple end-to-end pipeline:
 
 * * *
 
-## Sprint 0 Presentation (Required Sections)
-- Team Member Roles & Responsibilities
-- Problem Statement + Hypothesis
-- Project Description
-- Personas (at least 3)
-- Technologies
-- Algorithms
-- Project Schedule
-- Team Working Agreement
-- Retrospective
-- Links
+# KneeVision Final Application Artifacts
 
-* * *
+## Final MVP Demo
+- [Watch MVP Demo Video (YouTube)](TBD)
+- [Download MVP Demo Video (mp4)](TBD)
 
-## CS691 - Spring 2026 Deliverables
+---
+
+## Application Manuals
+
+### User Manual
+1. [View User Manual as PDF](TBD)
+2. [Download User Manual as Word Document](TBD)
+
+### Deployment Manual
+1. [View Deployment Manual as PDF](TBD)
+2. [Download Deployment Manual as Word Document](TBD)
+
+### API Documentation
+1. [View API Documentation as PDF](TBD)
+2. [Download API Documentation as Word Document](TBD)
+
+### KneeVision Technical Paper
+1. [View Technical Paper as PDF](TBD)
+2. [Download Technical Paper as Word Document](TBD)
+
+---
+
+# CS691 - Spring 2026 Deliverables
+
+## Presentations (Sprint Reviews)
 
 ### Sprint 0
-- **Group Wiki Page Link:** (this page)
-- **Sprint 0 Presentation Recording:** TBD
-- **Sprint 0 Slides (PDF):** TBD
-- **Sprint 0 Slides (PPTX):** TBD
-- **Retrospective Recording:** TBD
-- **Sprint Planning Recording (if required):** TBD
+0. [Watch Sprint 0 Presentation Video](TBD) | [Download mp4 File](TBD)  
+<br />0a. [View Sprint 0 Presentation Slides as PDF](TBD)  
+<br />0b. [Download Sprint 0 Presentation Slides as PowerPoint](TBD)
 
-### Team Working Agreement
-- **PDF:** TBD  
-- **Word Doc:** TBD
+### Sprint 1
+1. [Watch Sprint 1 Presentation Video](TBD) | [Download mp4 File](TBD)  
+<br />1a. [View Sprint 1 Presentation Slides as PDF](TBD)  
+<br />1b. [Download Sprint 1 Presentation Slides as PowerPoint](TBD)  
+<br />1c. [Link to Prototype (Figma)](TBD)  
+<br />1d. [Watch Sprint 1 Demo](TBD) | [Download Sprint 1 Demo (mp4)](TBD)  
+<br />1e. [Sprint 1 Front-End Source Code](TBD) | [Sprint 1 Back-End Source Code](TBD)
 
-* * *
+### Sprint 2
+2. [Watch Sprint 2 Presentation Video](TBD) | [Download mp4 File](TBD)  
+<br />2a. [View Sprint 2 Presentation Slides as PDF](TBD)  
+<br />2b. [Download Sprint 2 Presentation Slides as PowerPoint](TBD)  
+<br />2c. [Watch Sprint 2 Demo](TBD) | [Download Sprint 2 Demo (mp4)](TBD)  
+<br />2d. [Sprint 2 Front-End Source Code](TBD) | [Sprint 2 Back-End Source Code](TBD)
 
-## Additional Project Artifacts
+### Sprint 3
+3. [Watch Sprint 3 Presentation Video](TBD) | [Download mp4 File](TBD)  
+<br />3a. [View Sprint 3 Presentation Slides as PDF](TBD)  
+<br />3b. [Download Sprint 3 Presentation Slides as PowerPoint](TBD)  
+<br />3c. [Watch Final MVP Demo](TBD) | [Download Final MVP Demo (mp4)](TBD)  
+<br />3d. [MVP Front-End Source Code](TBD) | [MVP Back-End Source Code](TBD)
 
-### Personas (at least 3)
-- [Persona 1](./Persona-1)
-- [Persona 2](./Persona-2)
-- [Persona 3](./Persona-3)
+---
 
-### Links
-- **GitHub Repo:** TBD
-- **Project Backlog (GitHub Projects/Jira):** TBD
-- **Prototype (Figma) (if any):** TBD
+## Sprint Burndown Charts and Completed Tasks
+
+### Sprint 0
+1. [Sprint 0 Completed Tasks](TBD)
+<br />2. [Sprint 0 Burndown Chart](TBD)
+
+### Sprint 1
+1. [Sprint 1 Burndown Chart](TBD) | [Sprint 1 Completed Tasks](TBD)
+
+### Sprint 2
+1. [Sprint 2 Burndown Chart](TBD) | [Sprint 2 Completed Tasks](TBD)
+
+### Sprint 3
+1. [Sprint 3 Burndown Chart](TBD) | [Sprint 3 Completed Tasks](TBD)
+
+---
+
+## Sprint Planning
+
+### Sprint 1
+1. [Watch Sprint 1 Planning Video](TBD) | [Download mp4 File](TBD)
+
+### Sprint 2
+1. [Watch Sprint 2 Planning Video](TBD) | [Download mp4/zip File](TBD)
+
+### Sprint 3
+1. [Watch Sprint 3 Planning Video](TBD) | [Download mp4/zip File](TBD)
+
+---
+
+## Retrospectives
+
+### Sprint 0
+1. [Watch Sprint 0 Retrospective](TBD) | [Download mp4 File](TBD)
+
+### Sprint 1
+1. [Watch Sprint 1 Retrospective](TBD) | [Download mp4 File](TBD)
+
+### Sprint 2
+1. [Watch Sprint 2 Retrospective](TBD) | [Download mp4 File](TBD)
+
+### Sprint 3
+1. [Watch Sprint 3 Retrospective](TBD) | [Download mp4 File](TBD)
+
+---
+
+## Team Working Agreement
+- [Team Working Agreement as PDF](TBD) | [Team Working Agreement as Word Document](TBD)
+
+---
+
+## Diagrams
+- [Architecture Diagram](TBD)
+<br/>
+- [Sequence Diagram](TBD)
+<br/>
+- [Context Diagram](TBD)
+<br/>
+- [ER Diagram](TBD)
+<br/>
+- [State Diagram](TBD)
+<br/>
+- [Class Diagram](TBD)
+<br/>
+- [Concept Diagram](TBD)
+
+---
+
+# Additional Project Artifacts
+
+## Product Personas
+- [Persona 1: Patient / Individual User](TBD)
+<br/>
+- [Persona 2: Clinician / Radiologist](TBD)
+<br/>
+- [Persona 3: Researcher](TBD)
+
+---
+
+## Product User Stories and Acceptance Criteria
+- [View User Stories & Acceptance Criteria as PDF](TBD) | [Download as Excel Workbook](TBD)
+
+## User Stories and Acceptance Criteria (Sprint-wise)
+
+### Sprint 1
+- [View Sprint 1 User Stories as PDF](TBD) | [Download as Excel Workbook](TBD)
+
+### Sprint 2
+- [View Sprint 2 User Stories & Acceptance Criteria as PDF](TBD) | [Download as Excel Workbook](TBD)
+
+### Sprint 3
+- [View Sprint 3 User Stories & Acceptance Criteria as PDF](TBD) | [Download as Excel Workbook](TBD)
+
+---
+
+## Application Test Cases
+
+### Sprint 1
+- [View Test Cases as PDF](TBD) | [Download as Excel Workbook](TBD)
+
+### Sprint 2
+- [View Test Cases as PDF](TBD) | [Download as Excel Workbook](TBD)
+
+### Sprint 3
+- [View Test Cases as PDF](TBD) | [Download as Excel Workbook](TBD)
+
