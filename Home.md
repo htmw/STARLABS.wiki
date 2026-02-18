@@ -37,21 +37,21 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
     </td> 
     <td align="center" valign="center" style="padding: 10px;">
       <img src="https://github.com/identicons/manohar.png" width="200" height="250" style="object-fit: cover;">
-      <br />Manohar Killamsetti<br>(<a href="mailto:mk91217n@pace.edu">mk91217n@pace.edu</a>)(<a href="mailto:manoharkillamsetti@gmail.com">manoharkillamsetti@gmail.com</a>)<br />Frontend Developer<br>
+      <br />Manohar Killamsetti<br>(<a href="mailto:mk91217n@pace.edu">mk91217n@pace.edu</a>)(<a href="mailto:manoharkillamsetti@gmail.com">manoharkillamsetti@gmail.com</a>)<br />Scrum Master/Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
       <img src="https://github.com/user-attachments/assets/7516ed82-fb0b-4bbf-973a-8b076968392e" width="200" height="250" style="object-fit: cover;">
-      <br />Swatej Mella<br>(<a href="mailto:sm18331n@pace.edu">sm18331n@pace.edu</a>)(<a href="mailto:swatejgoudm@gmail.com">swatejgoudm@gmail.com</a>)<br />Backend Developer<br>
+      <br />Swatej Mella<br>(<a href="mailto:sm18331n@pace.edu">sm18331n@pace.edu</a>)(<a href="mailto:swatejgoudm@gmail.com">swatejgoudm@gmail.com</a>)<br />Developer<br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="center" style="padding: 10px;">
       <img src="https://github.com/user-attachments/assets/fe2c652e-e45f-4b5f-a999-9b93076e6805" width="200" height="250" style="object-fit: cover;">
-      <br />Siming Li<br>(<a href="mailto:sl05809n@pace.edu">sl05809n@pace.edu</a>)(<a href="mailto:lisiming3278@gmail.com">lisiming3278@gmail.com</a>)<br />ML / Data Developer<br>
+      <br />Siming Li<br>(<a href="mailto:sl05809n@pace.edu">sl05809n@pace.edu</a>)(<a href="mailto:lisiming3278@gmail.com">lisiming3278@gmail.com</a>)<br />Developer/Tester<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
       <img src="https://github.com/identicons/mem5.png" width="200" height="250" style="object-fit: cover;">
-      <br />Sarvesh Shah<br />(<a href="mailto:Ss41829n@pace.edu">Ss41829n@pace.edu</a>)(<a href="mailto:Sarveshshah2000@gmail.com">Sarveshshah2000@gmail.com</a>)<br />DevOps / Cloud<br>
+      <br />Sarvesh Shah<br />(<a href="mailto:Ss41829n@pace.edu">Ss41829n@pace.edu</a>)(<a href="mailto:Sarveshshah2000@gmail.com">Sarveshshah2000@gmail.com</a>)<br />Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
 <img src="https://github.com/user-attachments/assets/b2d569e3-a491-468e-abfa-44947451655e" width="200" height="250" style="object-fit: cover; object-position: 50% 10%;">
