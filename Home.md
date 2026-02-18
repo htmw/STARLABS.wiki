@@ -13,17 +13,31 @@
 </div>
 
 <div align="center">
-  <b>[One-line tagline]</b><br/>
-  <i>AI-assisted knee image analysis and reporting for faster, more consistent screening.</i>
+  <b>From X-ray to KL Grade — fast, consistent knee OA screening.</b><br/>
+  <i>AI-assisted knee X-ray analysis with explainable results and shareable reports.</i>
 </div>
+
+<br/>
+
 
 * * *
 
 ## Project Description
-KneeVision is a **[web/mobile]** application that helps **[target users]** analyze and manage **[knee-related imaging/records]** more efficiently.  
-The goal is to **[main outcome: detect/assess/track]** knee conditions by combining **[core features: upload, analysis, visualization, reports]** into one workflow.  
-Our product focuses on **[speed/consistency/accessibility]** and supports decision-making with **[AI/ML-assisted insights or rule-based scoring]**.  
-Success will be measured by **[metrics: model accuracy, reduced review time, user satisfaction, etc.]**.
+
+KneeVision is a **web-based platform** that uses **deep learning** to analyze **knee X-ray images** and provide a consistent assessment of **knee osteoarthritis severity**.
+
+### Why this matters
+Knee X-ray imaging is widely used, but severity interpretation can be **subjective and inconsistent** due to subtle visual differences and reliance on manual assessment. MRI can provide more detail, but it is **more expensive and less accessible**.  
+KneeVision addresses this by offering a scalable, consistent workflow to support knee OA assessment using widely available X-ray images.
+
+### Target users
+Designed for **individuals, researchers, and clinicians** who need consistent and scalable analysis of knee X-ray data.
+
+### Scope note
+KneeVision is an **AI-assisted decision-support and research tool**, **not a diagnostic system**.
+
+### Expected benefits
+Improved **consistency**, **scalability**, and reduced **subjectivity** in manual X-ray interpretation.
 
 * * *
 
@@ -55,7 +69,7 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
     </td>
     <td align="center" valign="center" style="padding: 10px;">
 <img src="https://github.com/user-attachments/assets/b2d569e3-a491-468e-abfa-44947451655e" width="200" height="250" style="object-fit: cover; object-position: 50% 10%;">
-      <br />Deep Patel<br>(<a href="mailto:xx12345p@pace.edu">dp11827n@pace.edu</a>)(<a href="mailto:personal@email.com">pateldeepp307@gmail.com</a>)<br />ML Developer<br>
+      <br />Deep Patel<br>(<a href="mailto:dp11827n@pace.edu">dp11827n@pace.edu</a>)(<a href="mailto:pateldeepp307@gmail.com">pateldeepp307@gmail.com</a>)<br />ML Developer<br>
     </td> 
   </tr>
 </table>
@@ -64,44 +78,85 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
 
 ## Project Design
 
-**High-level architecture (Sprint 0):**
-- [cite_start]**Frontend:** Next.js, React, Tailwind CSS [cite: 101, 102, 104]
-- [cite_start]**Backend API:** Node.js, Express, JWT [cite: 107]
-- [cite_start]**ML/Inference:** Python, FastAPI, TensorFlow (CNN) [cite: 112]
-- [cite_start]**Database & Storage:** PostgreSQL, AWS S3 / Cloudinary [cite: 118, 119]
-- [cite_start]**Deployment:** AWS [cite: 91]
+### High-level architecture (Sprint 0)
+KneeVision follows a simple end-to-end pipeline:
 
-**Core workflow:**
-1. **Upload:** User logs in and uploads knee X-ray images via the dashboard.
-2. **Process:** The image is pre-processed and sent to the ML Inference Service.
-3. **Analyze:** The CNN model predicts the KL Grade (0-4) and generates a Grad-CAM heatmap.
-4. **Visualize:** Results are displayed to the user with explainability layers.
-5. [cite_start]**Manage:** Data is stored for history tracking and export [cite: 95-111].
+- **Frontend (Web UI):** React + Next.js + Tailwind  
+  - Supports image upload, results dashboard, and an explainability (Grad-CAM) viewer.
+- **Backend API:** Node.js + Express + JWT  
+  - Handles authentication, file routing/handling, and orchestration.
+- **ML Inference Service:** Python + FastAPI + TensorFlow/PyTorch  
+  - Preprocesses images and runs CNN inference to output **KL Grade (0–4)**.
+  - Generates **Grad-CAM** heatmap for explainability.
+- **Data Layer:** PostgreSQL + AWS S3 / Cloudinary  
+  - Stores users/results and persists image assets for later access.
+
+### Core workflow
+1. **Upload:** User uploads a knee X-ray image through the web interface.
+2. **Process:** Backend routes the image to the ML inference service.
+3. **Analyze:** CNN predicts **KL Grade (0–4)** and produces a Grad-CAM heatmap.
+4. **Visualize:** UI displays severity output and basic visualization for interpretability.
+5. **Persist:** Results/images are stored for future review and history tracking.
+
+### MVP (Sprint 1+ direction)
+- Web-based interface
+- Image preprocessing pipeline
+- Deep learning model
+- Severity assessment output
+- Basic result visualization
+- Mobile-responsive UI
+
 * * *
 
 ## Languages and Tools
 
-### Languages & Frameworks
+### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=js,python" alt="Languages" />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" alt="Frontend" />
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
 </p>
 
-### ML & Data
+### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,fastapi" alt="ML" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" />
 </p>
 
-### Databases & Cloud
+### Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,aws" alt="DB & Cloud" />
-  </p>
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" />
+</p>
+
+### ML / Inference
+<p>
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" />
+</p>
+
+### Database & Cloud
+<p>
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" />
+  <img height="48" alt="image" src="https://github.com/user-attachments/assets/f0c7f289-2762-4975-aca4-bd510d8a8c32" />
+</p>
 
 ### Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=github,postman,figma" alt="Tools" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="Jira" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" />
 </p>
+
+### Misc. Libraries
+<p>
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" />
+  <img height="48" alt="image" src="https://github.com/user-attachments/assets/300d05c2-da4f-4914-a654-d3e71bc59edb" />
+
+</p>
+
 
 * * *
 
@@ -146,7 +201,3 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
 - **GitHub Repo:** TBD
 - **Project Backlog (GitHub Projects/Jira):** TBD
 - **Prototype (Figma) (if any):** TBD
-
-
-
-
