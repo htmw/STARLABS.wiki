@@ -36,7 +36,7 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
       <br />Daniel Fox<br>(<a href="mailto:df99571n@pace.edu">df99571n@pace.edu</a>)(<a href="mailto:dfox131@gmail.com">dfox131@gmail.com</a>)<br />Team Leader/Developer<br>
     </td> 
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://github.com/identicons/manohar.png" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/user-attachments/assets/a477697f-9045-45bc-890c-1986b0de2c23" width="200" height="250" style="object-fit: cover;">
       <br />Manohar Killamsetti<br>(<a href="mailto:mk91217n@pace.edu">mk91217n@pace.edu</a>)(<a href="mailto:manoharkillamsetti@gmail.com">manoharkillamsetti@gmail.com</a>)<br />Scrum Master/Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
@@ -148,3 +148,7 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
 - **GitHub Repo:** TBD
 - **Project Backlog (GitHub Projects/Jira):** TBD
 - **Prototype (Figma) (if any):** TBD
+
+
+
+
