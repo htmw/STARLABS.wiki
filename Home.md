@@ -55,7 +55,7 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
     </td>
     <td align="center" valign="center" style="padding: 10px;">
       <img src="https://github.com/identicons/mem6.png" width="200" height="250" style="object-fit: cover;">
-      <br />Deep Patel<br>(<a href="mailto:xx12345p@pace.edu">dp11827n@pace.edu</a>)(<a href="mailto:personal@email.com">pateldeepp307@gmail.com</a>)<br />QA / Documentation<br>
+      <br />Deep Patel<br>(<a href="mailto:xx12345p@pace.edu">dp11827n@pace.edu</a>)(<a href="mailto:personal@email.com">pateldeepp307@gmail.com</a>)<br />ML Developer<br>
     </td> 
   </tr>
 </table>
