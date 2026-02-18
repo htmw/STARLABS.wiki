@@ -54,7 +54,7 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
       <br />Sarvesh Shah<br />(<a href="mailto:Ss41829n@pace.edu">Ss41829n@pace.edu</a>)(<a href="mailto:Sarveshshah2000@gmail.com">Sarveshshah2000@gmail.com</a>)<br />DevOps / Cloud<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://github.com/identicons/mem6.png" width="200" height="250" style="object-fit: cover;">
+<img src="https://github.com/user-attachments/assets/b2d569e3-a491-468e-abfa-44947451655e" width="200" height="250" style="object-fit: cover; object-position: 50% 10%;">
       <br />Deep Patel<br>(<a href="mailto:xx12345p@pace.edu">dp11827n@pace.edu</a>)(<a href="mailto:personal@email.com">pateldeepp307@gmail.com</a>)<br />ML Developer<br>
     </td> 
   </tr>
