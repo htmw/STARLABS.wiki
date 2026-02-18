@@ -41,7 +41,7 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
     </td>
     <td align="center" valign="center" style="padding: 10px;">
       <img src="https://github.com/user-attachments/assets/7516ed82-fb0b-4bbf-973a-8b076968392e" width="200" height="250" style="object-fit: cover;">
-      <br />Swatej Mella<br>(<a href="mailto:sm18331n@pace.edu">sm18331n@pace.edu</a>)(<a href="mailto:swatejgoudm@gmail.com">swatejgoudm@gmail.com</a>)<br />Developer<br>
+      <br />Swatej Mella<br>(<a href="mailto:sm18331n@pace.edu">sm18331n@pace.edu</a>)(<a href="mailto:swatejgoudm@gmail.com">swatejgoudm@gmail.com</a>)<br />Backend Developer<br>
     </td>
   </tr>
   <tr>
@@ -50,8 +50,8 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
       <br />Siming Li<br>(<a href="mailto:sl05809n@pace.edu">sl05809n@pace.edu</a>)(<a href="mailto:lisiming3278@gmail.com">lisiming3278@gmail.com</a>)<br />Developer/Tester<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://github.com/identicons/mem5.png" width="200" height="250" style="object-fit: cover;">
-      <br />Sarvesh Shah<br />(<a href="mailto:Ss41829n@pace.edu">Ss41829n@pace.edu</a>)(<a href="mailto:Sarveshshah2000@gmail.com">Sarveshshah2000@gmail.com</a>)<br />Developer<br>
+      <img src="https://github.com/user-attachments/assets/8983bbda-953d-48d7-b7ab-d19224c1bc8c" width="200" height="250" style="object-fit: cover;">
+      <br />Sarvesh Shah<br />(<a href="mailto:Ss41829n@pace.edu">Ss41829n@pace.edu</a>)(<a href="mailto:Sarveshshah2000@gmail.com">Sarveshshah2000@gmail.com</a>)<br />Cloud Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
 <img src="https://github.com/user-attachments/assets/b2d569e3-a491-468e-abfa-44947451655e" width="200" height="250" style="object-fit: cover; object-position: 50% 10%;">
@@ -65,45 +65,43 @@ Success will be measured by **[metrics: model accuracy, reduced review time, use
 ## Project Design
 
 **High-level architecture (Sprint 0):**
-- **Frontend:** [React / Next.js / TBD]
-- **Backend API:** [FastAPI / Spring Boot / Node / TBD]
-- **Database:** [PostgreSQL / MongoDB / TBD]
-- **ML/Inference:** [PyTorch / TensorFlow / scikit-learn / TBD]
-- **Deployment:** [Docker + GitHub Actions + Cloud / TBD]
+- [cite_start]**Frontend:** Next.js, React, Tailwind CSS [cite: 101, 102, 104]
+- [cite_start]**Backend API:** Node.js, Express, JWT [cite: 107]
+- [cite_start]**ML/Inference:** Python, FastAPI, TensorFlow (CNN) [cite: 112]
+- [cite_start]**Database & Storage:** PostgreSQL, AWS S3 / Cloudinary [cite: 118, 119]
+- [cite_start]**Deployment:** AWS [cite: 91]
 
-**Core workflow (draft):**
-1. User logs in  
-2. Uploads knee data/images  
-3. System processes/analyzes  
-4. Shows results/visualizations  
-5. Saves history/report
-
+**Core workflow:**
+1. **Upload:** User logs in and uploads knee X-ray images via the dashboard.
+2. **Process:** The image is pre-processed and sent to the ML Inference Service.
+3. **Analyze:** The CNN model predicts the KL Grade (0-4) and generates a Grad-CAM heatmap.
+4. **Visualize:** Results are displayed to the user with explainability layers.
+5. [cite_start]**Manage:** Data is stored for history tracking and export [cite: 95-111].
 * * *
 
 ## Languages and Tools
 
 ### Languages & Frameworks
-![Python](https://skillicons.dev/icons?i=python)
-![Java](https://skillicons.dev/icons?i=java)
-![React](https://skillicons.dev/icons?i=react)
-![NodeJS](https://skillicons.dev/icons?i=nodejs)
+<p>
+  <img src="https://skillicons.dev/icons?i=js,python" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend" />
+</p>
 
-### ML & Data (if any)
-![TensorFlow](https://skillicons.dev/icons?i=tensorflow)
-![PyTorch](https://skillicons.dev/icons?i=pytorch)
+### ML & Data
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,fastapi" alt="ML" />
+</p>
 
-### Databases
-![Postgres](https://skillicons.dev/icons?i=postgres)
-![MongoDB](https://skillicons.dev/icons?i=mongodb)
-
-### DevOps
-![Docker](https://skillicons.dev/icons?i=docker)
-![GitHubActions](https://skillicons.dev/icons?i=githubactions)
+### Databases & Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,aws" alt="DB & Cloud" />
+  </p>
 
 ### Tools
-![GitHub](https://skillicons.dev/icons?i=github)
-![Figma](https://skillicons.dev/icons?i=figma)
-![Postman](https://skillicons.dev/icons?i=postman)
+<p>
+  <img src="https://skillicons.dev/icons?i=github,postman,figma" alt="Tools" />
+</p>
 
 * * *
 
