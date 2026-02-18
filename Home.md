@@ -254,7 +254,7 @@ KneeVision follows a simple end-to-end pipeline:
 ## Retrospectives
 
 ### Sprint 0
-1. [Watch Sprint 0 Retrospective](TBD) | [Download mp4 File](TBD)
+1. [Watch Sprint 0 Retrospective](TBD) | [Download mp4 File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Retrospectives/KneeVision%20-%20Sprint%200%20Retrospective.mp4)
 
 ### Sprint 1
 1. [Watch Sprint 1 Retrospective](TBD) | [Download mp4 File](TBD)
