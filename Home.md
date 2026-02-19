@@ -292,12 +292,12 @@ KneeVision follows a simple end-to-end pipeline:
 # Additional Project Artifacts
 
 ## Product Personas
-- [Persona 1: Patient / Individual User](TBD)
+[Practitioner](https://github.com/user-attachments/files/25427849/Practitioner.pdf)
 <br/>
-- [Persona 2: Clinician / Radiologist](TBD)
+[ResearchCoordinator](https://github.com/user-attachments/files/25427853/ResearchCoordinator.pdf)
+<br/> 
+[Learner](https://github.com/user-attachments/files/25427842/Learner.pdf)
 <br/>
-- [Persona 3: Researcher](TBD)
-
 ---
 
 ## Product User Stories and Acceptance Criteria
