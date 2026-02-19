@@ -194,7 +194,7 @@ KneeVision follows a simple end-to-end pipeline:
 
 ### Sprint 0
 0. [Watch Sprint 0 Presentation Video](https://youtu.be/-w5cNoMeBQk) | [Download mp4 File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Presentations/KneeVision%20-%20Sprint%200%20Presentation.mp4)  
-<br />0a. [View Sprint 0 Presentation Slides as PDF](TBD)  
+<br />0a. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/STARLABS/blob/main/Documents/Powerpoint_Presentations/KneeVision%20-%20Sprint%200%20Presentation.pdf)  
 <br />0b. [Download Sprint 0 Presentation Slides as PowerPoint](TBD)
 
 ### Sprint 1
