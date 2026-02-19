@@ -292,12 +292,13 @@ KneeVision follows a simple end-to-end pipeline:
 # Additional Project Artifacts
 
 ## Product Personas
-[Practitioner](https://github.com/user-attachments/files/25427849/Practitioner.pdf)
-<br/>
-[ResearchCoordinator](https://github.com/user-attachments/files/25427853/ResearchCoordinator.pdf)
-<br/> 
-[Learner](https://github.com/user-attachments/files/25427842/Learner.pdf)
-<br/>
+## Personas (PDF)
+- [Learner](https://github.com/htmw/STARLABS/blob/main/Documents/Persona/Learner.pdf)
+- <br/>
+- [Practitioner](https://github.com/htmw/STARLABS/blob/main/Documents/Persona/Practitioner.pdf)
+- <br/>
+- [Research Coordinator](https://github.com/htmw/STARLABS/blob/main/Documents/Persona/ResearchCoordinator.pdf)
+- <br/>
 ---
 
 ## Product User Stories and Acceptance Criteria
