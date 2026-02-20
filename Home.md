@@ -268,7 +268,7 @@ KneeVision follows a simple end-to-end pipeline:
 ---
 
 ## Team Working Agreement
-- [Team Working Agreement as PDF](https://github.com/htmw/STARLABS/blob/main/Documents/Team_Working_Agreement/TeamAgreement.pdf) 
+- [Team Working Agreement as PDF](https://github.com/htmw/STARLABS/blob/main/Documents/Team_Working_Agreement/Teamwork_Agreement.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/STARLABS/blob/main/Documents/Team_Working_Agreement/Teamwork_Agreement.docx)
 ---
 
 ## Diagrams
