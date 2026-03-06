@@ -45,6 +45,13 @@ Improved **consistency**, **scalability**, and reduced **subjectivity** in manua
 
 <table style="width:100%; border-collapse: collapse;">
   <tr>
+    <td align="center" valign="center" style="padding: 10px;" colspan="3">
+      <img src="https://github.com/user-attachments/assets/3ef222c4-c94e-48da-b75c-8befe30a1571" width="200" height="250" style="object-fit: cover;">
+      <br />Henry Wong<br>(<a href="mailto:mailto:hwong@pace.edu">hwong@pace.edu</a>)<br />Project Manager<br>
+    </td> 
+  </tr>
+  
+  <tr>
     <td align="center" valign="center" style="padding: 10px;">
       <img src="https://github.com/user-attachments/assets/f5b85c67-1e53-4404-b2f2-61959e2eced9" width="200" height="250" style="object-fit: cover;">
       <br />Daniel Fox<br>(<a href="mailto:df99571n@pace.edu">df99571n@pace.edu</a>)(<a href="mailto:dfox131@gmail.com">dfox131@gmail.com</a>)<br />Team Leader/Developer<br>
@@ -58,6 +65,7 @@ Improved **consistency**, **scalability**, and reduced **subjectivity** in manua
       <br />Swatej Mella<br>(<a href="mailto:sm18331n@pace.edu">sm18331n@pace.edu</a>)(<a href="mailto:swatejgoudm@gmail.com">swatejgoudm@gmail.com</a>)<br />Backend Developer<br>
     </td>
   </tr>
+  
   <tr>
     <td align="center" valign="center" style="padding: 10px;">
       <img src="https://github.com/user-attachments/assets/fe2c652e-e45f-4b5f-a999-9b93076e6805" width="200" height="250" style="object-fit: cover;">
