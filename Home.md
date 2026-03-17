@@ -47,7 +47,7 @@ Improved **consistency**, **scalability**, and reduced **subjectivity** in manua
   <tr>
     <td align="center" valign="center" style="padding: 10px;" colspan="3">
       <img src="https://github.com/user-attachments/assets/3ef222c4-c94e-48da-b75c-8befe30a1571" width="200" height="250" style="object-fit: cover;">
-      <br />Henry Wong<br>(<a href="mailto:mailto:hwong@pace.edu">hwong@pace.edu</a>)<br />Project Manager<br>
+      <br />Henry Wong<br>(<a href="mailto:mailto:hwong@pace.edu">hwong@pace.edu</a>)<br />AI/ML Advisor<br>
     </td> 
   </tr>
   
