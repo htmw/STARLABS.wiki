@@ -115,7 +115,10 @@ KneeVision follows a simple end-to-end pipeline:
 - Mobile-responsive UI
 
 * * *
-
+## User Interface Design
+### Sprint 1
+1. [Figma](https://www.figma.com/design/IuBYM4197KLb9ZZlCKxmnp/kneevision-pages?node-id=0-1&t=mQ2tXc2GhNjER0WA-1)
+* * *
 ## Languages and Tools
 
 ### Languages
