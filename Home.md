@@ -149,7 +149,7 @@ KneeVision follows a simple end-to-end pipeline:
 
 ### Database & Cloud
 <p>
-  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" />
   <img height="48" alt="image" src="https://github.com/user-attachments/assets/f0c7f289-2762-4975-aca4-bd510d8a8c32" />
 </p>
 
