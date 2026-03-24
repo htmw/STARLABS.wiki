@@ -71,7 +71,7 @@ Improved **consistency**, **scalability**, and reduced **subjectivity** in manua
       <br />Siming Li<br>(<a href="mailto:sl05809n@pace.edu">sl05809n@pace.edu</a>)(<a href="mailto:lisiming3278@gmail.com">lisiming3278@gmail.com</a>)<br />Developer/Tester<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://github.com/user-attachments/assets/33a0c6a7-e458-4f29-88e5-ad78df6090e6" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/user-attachments/assets/04d7e3b6-70ab-4dea-b95d-f55b9181d1c2" width="200" height="250" style="object-fit: cover;">
       <br />Sarvesh Shah<br />(<a href="mailto:Ss41829n@pace.edu">Ss41829n@pace.edu</a>)(<a href="mailto:Sarveshshah2000@gmail.com">Sarveshshah2000@gmail.com</a>)<br />Cloud Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
