@@ -212,7 +212,7 @@ KneeVision follows a simple end-to-end pipeline:
 1. [Watch Sprint 1 Presentation Video](TBD) | [Download mp4 File](TBD)  
 <br />1a. [View Sprint 1 Presentation Slides as PDF](TBD)  
 <br />1b. [Download Sprint 1 Presentation Slides as PowerPoint](TBD)  
-<br />1c. [Link to Prototype (Figma)](TBD)  
+<br />1c. [Link to Prototype (Figma)](https://www.figma.com/design/IuBYM4197KLb9ZZlCKxmnp/kneevision-pages?node-id=0-1&t=mQ2tXc2GhNjER0WA-1)
 <br />1d. [Watch Sprint 1 Demo](TBD) | [Download Sprint 1 Demo (mp4)](TBD)  
 <br />1e. [Sprint 1 Front-End Source Code](TBD) | [Sprint 1 Back-End Source Code](TBD)
 
