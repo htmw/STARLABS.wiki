@@ -278,19 +278,18 @@ KneeVision follows a simple end-to-end pipeline:
 ---
 
 ## Diagrams
-- [Architecture Diagram](TBD)
+- [Architecture Diagram](https://github.com/htmw/STARLABS/blob/main/Documents/Diagrams/ArchitectureDiagram.png)
 <br/>
-- [Sequence Diagram](TBD)
+- [Sequence Diagram](https://github.com/htmw/STARLABS/blob/main/Documents/Diagrams/SequenceDiagram.png)
 <br/>
-- [Context Diagram](TBD)
+- [Context Diagram](https://github.com/htmw/STARLABS/blob/main/Documents/Diagrams/ContextDiagram.png)
 <br/>
-- [ER Diagram](TBD)
+- [ER Diagram](https://github.com/htmw/STARLABS/blob/main/Documents/Diagrams/ERDiagram.png)
 <br/>
-- [State Diagram](TBD)
+- [State Diagram](https://github.com/htmw/STARLABS/blob/main/Documents/Diagrams/StateDiagram.png)
 <br/>
-- [Class Diagram](TBD)
-<br/>
-- [Concept Diagram](TBD)
+- [Class Diagram](https://github.com/htmw/STARLABS/blob/main/Documents/Diagrams/ClassDiagram.png)
+
 
 ---
 
