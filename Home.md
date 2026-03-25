@@ -313,7 +313,7 @@ KneeVision follows a simple end-to-end pipeline:
 ---
 
 ## Product User Stories and Acceptance Criteria
-- [View User Stories & Acceptance Criteria as PDF](https://github.com/htmw/STARLABS/blob/main/Documents/User_Stories/UserStories.pdf) | [Download as Excel Workbook](https://github.com/htmw/STARLABS/blob/main/Documents/User_Stories/Sprint1_UserStories.xlsx)
+- [View User Stories & Acceptance Criteria as PDF](https://github.com/htmw/STARLABS/blob/main/Documents/User_Stories/UserStories.pdf) | [Download as Excel Workbook](https://github.com/htmw/STARLABS/blob/main/Documents/User_Stories/UserStories.xlsx)
 
 ## User Stories and Acceptance Criteria (Sprint-wise)
 
