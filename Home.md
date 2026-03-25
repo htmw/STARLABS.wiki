@@ -324,7 +324,7 @@ KneeVision follows a simple end-to-end pipeline:
 ## Application Test Cases
 
 ### Sprint 1
-- [View Test Cases as PDF](TBD) | [Download as Excel Workbook](TBD)
+- [View Test Cases as PDF](https://github.com/htmw/STARLABS/blob/main/Documents/Test_cases/TestCases_frontend_backend.pdf) | [Download as Excel Workbook](TBD)
 
 ### Sprint 2
 - [View Test Cases as PDF](TBD) | [Download as Excel Workbook](TBD)
