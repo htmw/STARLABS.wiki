@@ -122,39 +122,38 @@ KneeVision follows a simple end-to-end pipeline:
 - Mobile-responsive UI
 
 * * *
-
 ## Languages and Tools
 
 ### Languages
 <p>
-  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" />
   <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" />
 </p>
 
 ### Frontend
 <p>
   <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
-  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" alt="Vite" />
   <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" />
 </p>
 
 ### Backend
 <p>
   <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" />
-  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express.js" />
+  <img height="48" src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/jsonwebtokens.svg" alt="JWT" />
+  <img height="48" src="https://cdn.simpleicons.org/auth0" alt="Auth" />
 </p>
 
 ### ML / Inference
 <p>
-  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" />
-  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" />
-  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="ML Inference" />
 </p>
 
 ### Database & Cloud
 <p>
   <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" />
-  <img height="48" alt="image" src="https://github.com/user-attachments/assets/f0c7f289-2762-4975-aca4-bd510d8a8c32" />
+  <img height="48" alt="AWS" src="https://github.com/user-attachments/assets/f0c7f289-2762-4975-aca4-bd510d8a8c32" />
 </p>
 
 ### Tools
@@ -167,14 +166,13 @@ KneeVision follows a simple end-to-end pipeline:
 
 ### Misc. Libraries
 <p>
-  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" />
-  <img height="48" alt="image" src="https://github.com/user-attachments/assets/300d05c2-da4f-4914-a654-d3e71bc59edb" />
-
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" alt="Jest" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" alt="Vitest" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eslint/eslint-original.svg" alt="ESLint" />
+  <img height="48" src="https://cdn.simpleicons.org/prettier" alt="Prettier" />
 </p>
 
-
 * * *
-
 # KneeVision Final Application Artifacts
 
 ## Final MVP Demo
