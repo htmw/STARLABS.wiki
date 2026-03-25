@@ -234,7 +234,7 @@ KneeVision follows a simple end-to-end pipeline:
 1. [Sprint 0 Completed Tasks](https://github.com/htmw/STARLABS/blob/main/Documents/Completed%20Tasks/Sprint0_completed_task.jpeg)
 
 ### Sprint 1
-1. [Sprint 1 Completed Tasks](TBD)
+1. [Sprint 1 Completed Tasks](https://github.com/htmw/STARLABS/blob/main/Documents/Completed%20Tasks/Sprint1_completed_task.jpg)
 
 ### Sprint 2
 1. [Sprint 2 Completed Tasks](TBD)
