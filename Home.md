@@ -228,7 +228,7 @@ KneeVision follows a simple end-to-end pipeline:
 
 ---
 
-## Sprint Completed Tasks
+## Sprint Burndown Charts and Completed Tasks
 
 ### Sprint 0
 1. [Sprint 0 Completed Tasks](https://github.com/htmw/STARLABS/blob/main/Documents/Completed%20Tasks/Sprint0_completed_task.jpeg)
