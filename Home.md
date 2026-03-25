@@ -23,7 +23,15 @@
 
 ## Project Description
 
-KneeVision is a **web-based platform** that uses **deep learning** to analyze **knee X-ray images** and provide a consistent assessment of **knee osteoarthritis severity**.
+KneeVision is a web-based platform that uses machine learning to analyze knee X-ray images, enabling faster and more accessible diagnostic insights. 
+For researchers and medical professionals 
+who upload knee X-ray images 
+the KneeVision app 
+is a web-based application that uses machine learning to analyze knee X-rays and assist in detecting potential conditions 
+that provides faster, data-driven insights to support diagnosis and decision-making 
+unlike traditional workflows that rely solely on manual review by specialists and can be time-consuming 
+our application improves accessibility and efficiency by enabling quick image analysis and centralized result management
+
 
 ### Why this matters
 Knee X-ray imaging is widely used, but severity interpretation can be **subjective and inconsistent** due to subtle visual differences and reliance on manual assessment. MRI can provide more detail, but it is **more expensive and less accessible**.  
