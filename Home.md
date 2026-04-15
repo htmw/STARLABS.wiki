@@ -259,7 +259,7 @@ KneeVision follows a simple end-to-end pipeline:
 1. [Watch Sprint 2 Planning Video](https://youtu.be/wHXmGdTbgr4) | [Download mp4/zip File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Planning/KneeVision%20-%20Sprint%202%20Planning.mp4)
 
 ### Sprint 3
-1. [Watch Sprint 3 Planning Video](TBD) | [Download mp4/zip File](TBD)
+1. [Watch Sprint 3 Planning Video](https://youtu.be/H28_5m3OOkM) | [Download mp4/zip File](TBD)
 
 ---
 
