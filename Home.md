@@ -196,8 +196,8 @@ KneeVision follows a simple end-to-end pipeline:
 2. [Download API Documentation as Word Document](TBD)
 
 ### KneeVision Technical Paper
-1. [View Technical Paper as PDF](TBD)
-2. [Download Technical Paper as Word Document](TBD)
+1. [View Technical Paper as PDF](https://github.com/htmw/STARLABS/blob/main/Documents/Technical_Paper/KneeVision_Paper.pdf)
+2. [Download Technical Paper as Word Document](https://github.com/htmw/STARLABS/blob/main/Documents/Technical_Paper/KneeVision_Paper.docx)
 
 ---
 
