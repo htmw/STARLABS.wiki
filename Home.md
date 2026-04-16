@@ -219,7 +219,7 @@ KneeVision follows a simple end-to-end pipeline:
 <br />1e. [Sprint 1 Front-End Source Code](TBD) | [Sprint 1 Back-End Source Code](TBD)
 
 ### Sprint 2
-2. [Watch Sprint 2 Presentation Video](https://youtu.be/o_EbQwVMI4I) | [Download mp4 File](TBD)  
+2. [Watch Sprint 2 Presentation Video](https://youtu.be/o_EbQwVMI4I) | [Download mp4 File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Presentations/KneeVision%20-%20Sprint%202%20Presentation.mp4)  
 <br />2a. [View Sprint 2 Presentation Slides as PDF](TBD)  
 <br />2b. [Download Sprint 2 Presentation Slides as PowerPoint](TBD)  
 <br />2c. [Watch Sprint 2 Demo](TBD) | [Download Sprint 2 Demo (mp4)](TBD)  
