@@ -68,7 +68,7 @@ Improved **consistency**, **scalability**, and reduced **subjectivity** in manua
       <br />Manohar Killamsetti<br>(<a href="mailto:mk91217n@pace.edu">mk91217n@pace.edu</a>)(<a href="mailto:manoharkillamsetti@gmail.com">manoharkillamsetti@gmail.com</a>)<br />Scrum Master/Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://github.com/user-attachments/assets/7516ed82-fb0b-4bbf-973a-8b076968392e" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/user-attachments/assets/db577d01-a3d3-4da6-be60-ddee25e89780" width="200" height="250" style="object-fit: cover;">
       <br />Swatej Mella<br>(<a href="mailto:sm18331n@pace.edu">sm18331n@pace.edu</a>)(<a href="mailto:swatejgoudm@gmail.com">swatejgoudm@gmail.com</a>)<br />Backend Developer<br>
     </td>
   </tr>
