@@ -192,8 +192,8 @@ KneeVision follows a simple end-to-end pipeline:
 2. [Download Deployment Manual as Word Document](https://github.com/htmw/STARLABS/blob/main/Documents/Deployment_Manual/KneeVision_DeploymentManual.docx)
 
 ### API Documentation
-1. [View API Documentation as PDF](TBD)
-2. [Download API Documentation as Word Document](TBD)
+1. [View API Documentation as PDF](https://github.com/htmw/STARLABS/blob/main/Documents/API_Reference/KneeVision_APIReference.pdf)
+2. [Download API Documentation as Word Document](https://github.com/htmw/STARLABS/blob/main/Documents/API_Reference/KneeVision_APIReference.docx)
 
 ### KneeVision Technical Paper
 1. [View Technical Paper as PDF](https://github.com/htmw/STARLABS/blob/main/Documents/Technical_Paper/KneeVision_Paper.pdf)
@@ -227,8 +227,8 @@ KneeVision follows a simple end-to-end pipeline:
 
 ### Sprint 3
 3. [Watch Sprint 3 Presentation Video](https://youtu.be/TVt4dmTrdXE) | [Download mp4 File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Presentations/KneeVision%20-%20Sprint%203%20Presentation.mp4)  
-<br />3a. [View Sprint 3 Presentation Slides as PDF](TBD)  
-<br />3b. [Download Sprint 3 Presentation Slides as PowerPoint](TBD)  
+<br />3a. [View Sprint 3 Presentation Slides as PDF](https://github.com/htmw/STARLABS/blob/main/Documents/Powerpoint_Presentations/KneeVision%20-%20Sprint%203%20Presentation.pdf)  
+<br />3b. [Download Sprint 3 Presentation Slides as PowerPoint](https://github.com/htmw/STARLABS/blob/main/Documents/Powerpoint_Presentations/KneeVision%20-%20Sprint%203%20Presentation.pptx)  
 <br />3c. [Watch Final MVP Demo](TBD) | [Download Final MVP Demo (mp4)](TBD)  
 <br />3d. [MVP Front-End Source Code](https://github.com/htmw/STARLABS/blob/main/frontend) | [MVP Back-End Source Code](https://github.com/htmw/STARLABS/blob/main/backend)
 
