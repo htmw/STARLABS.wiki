@@ -230,7 +230,7 @@ KneeVision follows a simple end-to-end pipeline:
 <br />3a. [View Sprint 3 Presentation Slides as PDF](TBD)  
 <br />3b. [Download Sprint 3 Presentation Slides as PowerPoint](TBD)  
 <br />3c. [Watch Final MVP Demo](TBD) | [Download Final MVP Demo (mp4)](TBD)  
-<br />3d. [MVP Front-End Source Code](TBD) | [MVP Back-End Source Code](TBD)
+<br />3d. [MVP Front-End Source Code](https://github.com/htmw/STARLABS/blob/main/frontend) | [MVP Back-End Source Code](https://github.com/htmw/STARLABS/blob/main/backend)
 
 ---
 
