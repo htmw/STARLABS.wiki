@@ -226,7 +226,7 @@ KneeVision follows a simple end-to-end pipeline:
 <br />2d. [Sprint 2 Front-End Source Code](https://github.com/htmw/STARLABS/blob/main/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/STARLABS/blob/main/backend)
 
 ### Sprint 3
-3. [Watch Sprint 3 Presentation Video](TBD) | [Download mp4 File](TBD)  
+3. [Watch Sprint 3 Presentation Video](https://youtu.be/TVt4dmTrdXE) | [Download mp4 File](TBD)  
 <br />3a. [View Sprint 3 Presentation Slides as PDF](TBD)  
 <br />3b. [Download Sprint 3 Presentation Slides as PowerPoint](TBD)  
 <br />3c. [Watch Final MVP Demo](TBD) | [Download Final MVP Demo (mp4)](TBD)  
