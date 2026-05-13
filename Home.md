@@ -246,7 +246,7 @@ KneeVision follows a simple end-to-end pipeline:
 1. [Sprint 2 Burndown Chart](https://github.com/htmw/STARLABS/blob/main/Documents/Burndown_Chart/Sprint2_BurndownChart.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/STARLABS/blob/main/Documents/Completed%20Tasks/Sprint2_completed_task.jpg)
 
 ### Sprint 3
-1. [Sprint 3 Burndown Chart]() | [Sprint 3 Completed Tasks](TBD)
+1. [Sprint 3 Burndown Chart](https://github.com/htmw/STARLABS/blob/main/Documents/Burndown_Chart/Sprint3_BurndownChart.png) | [Sprint 3 Completed Tasks](TBD)
 
 ---
 
