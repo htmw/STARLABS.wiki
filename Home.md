@@ -184,12 +184,12 @@ KneeVision follows a simple end-to-end pipeline:
 ## Application Manuals
 
 ### User Manual
-1. [View User Manual as PDF](TBD)
-2. [Download User Manual as Word Document](TBD)
+1. [View User Manual as PDF](https://github.com/htmw/STARLABS/blob/main/Documents/User_Manual/KneeVision_UserManual.pdf)
+2. [Download User Manual as Word Document](https://github.com/htmw/STARLABS/blob/main/Documents/User_Manual/KneeVision_UserManual.docx)
 
 ### Deployment Manual
-1. [View Deployment Manual as PDF](TBD)
-2. [Download Deployment Manual as Word Document](TBD)
+1. [View Deployment Manual as PDF](https://github.com/htmw/STARLABS/blob/main/Documents/Deployment_Manual/KneeVision_DeploymentManual.pdf)
+2. [Download Deployment Manual as Word Document](https://github.com/htmw/STARLABS/blob/main/Documents/Deployment_Manual/KneeVision_DeploymentManual.docx)
 
 ### API Documentation
 1. [View API Documentation as PDF](TBD)
