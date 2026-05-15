@@ -177,7 +177,7 @@ KneeVision follows a simple end-to-end pipeline:
 
 ## Final MVP Demo
 - [Watch MVP Demo Video (YouTube)](https://youtu.be/YF1OrFzHcAQ)
-- [Download MVP Demo Video (mp4)](TBD)
+- [Download MVP Demo Video (mp4)](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Demo/KneeVision%20-%20Final%20MVP%20Demo.mp4)
 
 ---
 
@@ -229,7 +229,7 @@ KneeVision follows a simple end-to-end pipeline:
 3. [Watch Sprint 3 Presentation Video](https://youtu.be/TVt4dmTrdXE) | [Download mp4 File](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Presentations/KneeVision%20-%20Sprint%203%20Presentation.mp4)  
 <br />3a. [View Sprint 3 Presentation Slides as PDF](https://github.com/htmw/STARLABS/blob/main/Documents/Powerpoint_Presentations/KneeVision%20-%20Sprint%203%20Presentation.pdf)  
 <br />3b. [Download Sprint 3 Presentation Slides as PowerPoint](https://github.com/htmw/STARLABS/blob/main/Documents/Powerpoint_Presentations/KneeVision%20-%20Sprint%203%20Presentation.pptx)  
-<br />3c. [Watch Final MVP Demo](https://youtu.be/YF1OrFzHcAQ) | [Download Final MVP Demo (mp4)](TBD)  
+<br />3c. [Watch Final MVP Demo](https://youtu.be/YF1OrFzHcAQ) | [Download Final MVP Demo (mp4)](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Demo/KneeVision%20-%20Final%20MVP%20Demo.mp4)  
 <br />3d. [MVP Front-End Source Code](https://github.com/htmw/STARLABS/blob/main/frontend) | [MVP Back-End Source Code](https://github.com/htmw/STARLABS/blob/main/backend)
 
 ---
