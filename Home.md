@@ -176,7 +176,7 @@ KneeVision follows a simple end-to-end pipeline:
 # KneeVision Final Application Artifacts
 
 ## Final MVP Demo
-- [Watch MVP Demo Video (YouTube)](TBD)
+- [Watch MVP Demo Video (YouTube)](https://youtu.be/YF1OrFzHcAQ)
 - [Download MVP Demo Video (mp4)](TBD)
 
 ---
