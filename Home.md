@@ -344,3 +344,4 @@ KneeVision follows a simple end-to-end pipeline:
 ### Final MVP Source Code
 - [Frontend Source Code](https://github.com/htmw/STARLABS/blob/main/frontend)
 - [Backend Source Code](https://github.com/htmw/STARLABS/blob/main/backend)
+- [ML Source Code](https://github.com/htmw/STARLABS/tree/main/ml-source)
