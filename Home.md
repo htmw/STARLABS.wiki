@@ -175,6 +175,9 @@ KneeVision follows a simple end-to-end pipeline:
 * * *
 # KneeVision Final Application Artifacts
 
+## Live Application
+- [Open Live Application (Vercel)](https://frontend-three-khaki-28.vercel.app/)
+
 ## Final MVP Demo
 - [Watch MVP Demo Video (YouTube)](https://youtu.be/YF1OrFzHcAQ)
 - [Download MVP Demo Video (mp4)](https://github.com/htmw/STARLABS/blob/main/Documents/Videos/Demo/KneeVision%20-%20Final%20MVP%20Demo.mp4)
